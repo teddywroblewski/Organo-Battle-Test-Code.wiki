@@ -1,0 +1,1 @@
+This is where the complete list of chemicals will go and the assigned game values with them
