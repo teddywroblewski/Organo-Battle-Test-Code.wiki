@@ -1,0 +1,1 @@
+This is where game ideas will first be recorded. Then workflow and coding considerations can be assigned.
