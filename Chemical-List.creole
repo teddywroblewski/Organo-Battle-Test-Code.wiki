@@ -1,6 +1,6 @@
 This is where the complete list of chemicals will go and the assigned game values with them.
 # 2-Phenyl-2-Propanol
-# # //Source: // https://pubchem.ncbi.nlm.nih.gov/compound/2-Phenyl-2-propanol
+## //Source: // https://pubchem.ncbi.nlm.nih.gov/compound/2-Phenyl-2-propanol
 
 //Game Values//
 Acute Oral Toxicity
