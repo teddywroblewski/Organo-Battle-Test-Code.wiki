@@ -1,7 +1,7 @@
 This is where the complete list of chemicals will go and the assigned game values with them.
-# Layout: Title
-## //Source//
-## //Game Values//
+**# Layout: Title**
+**## //Source//**
+**## //Game Values//**
 
 # 2-Phenyl-2-Propanol
 ## //https://pubchem.ncbi.nlm.nih.gov/compound/2-Phenyl-2-propanol//
