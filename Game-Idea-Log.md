@@ -6,4 +6,4 @@ The next step in this code is to create meaning for the Benzene group. We now ha
 
 _2018.12.2_
 
-There is now a skeleton code with working logic. Moving forward, another reaction scheme needs to be created (carbonyl group as well as a benzoic acid group). We also need to improve the graphics and create an animation of each avatar. The final step before release will be extensive work for creating a domain and allowing for the computer-computer interface to work. 
+There is now a skeleton code with working logic. Moving forward, another reaction scheme needs to be created (carbonyl group as well as a benzoic acid group). We also need to improve the graphics and create an animation of each avatar. The final step before release will be extensive work for creating a domain and allowing for the computer-computer interface to work. After creating the carbonyl group, we need to have the code run and shown to Ogar for chemistry certification so that all information displayed is correct.
