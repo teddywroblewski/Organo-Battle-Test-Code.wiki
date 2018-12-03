@@ -2,15 +2,12 @@ This is where the complete list of chemicals will go and the assigned game value
 # 2-Phenyl-2-Propanol
 ## //Source: // https://pubchem.ncbi.nlm.nih.gov/compound/2-Phenyl-2-propanol
 ## //Game Values:// Acute Oral Toxicity
-
 # Trinitrotoluene 
 ##//Source:// https://pubchem.ncbi.nlm.nih.gov/compound/Trinitrotoluene
 ## //Game Values:// Explosive 
-
 # P-Xylene
 ## //Source:// https://pubchem.ncbi.nlm.nih.gov/compound/p-xylene
 ## //Game Values:// Carcinogen and Flammable 
-
 # P-Bromotoluene
 ### Source
 https://pubchem.ncbi.nlm.nih.gov/compound/4-bromotoluene
